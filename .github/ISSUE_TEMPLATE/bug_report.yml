@@ -1,0 +1,41 @@
+name: Bug report
+description: Signaler un problème de code, de reproduction ou de documentation.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Merci de donner assez de contexte pour que le problème puisse être reproduit.
+  - type: input
+    id: area
+    attributes:
+      label: Zone concernée
+      placeholder: ex. tfidf_char_svm, README, features_struct_ki04
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Résumé du problème
+      placeholder: Décris ce qui ne fonctionne pas.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Étapes pour reproduire
+      placeholder: Commandes, dataset, arguments, logs utiles.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Résultat attendu
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environnement
+      placeholder: OS, version Python, dépendances, CPU/GPU.

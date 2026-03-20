@@ -1,0 +1,30 @@
+name: Experiment request
+description: Proposer une nouvelle expérience, ablation ou piste de comparaison.
+title: "[Experiment] "
+labels:
+  - research
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      placeholder: Quelle hypothèse ou question de recherche veux-tu tester ?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposition
+      placeholder: Décris le protocole, le script concerné et les variantes prévues.
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Métriques visées
+      placeholder: Macro-F1, accuracy, delta par classe, robustesse domaine, etc.
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risques ou dépendances
+      placeholder: Coût GPU, nouveaux artefacts, changements de split, disponibilité des données.
